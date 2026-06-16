@@ -1,64 +1,69 @@
 <div align="center">
-  <h1>Hey there! 👋 I'm Abdulrahman</h1>
-  <p><b>Frontend Specialist | Full-Stack & Mobile Developer in Training</b></p>
-  <p>Building at the intersection of modern web ecosystems, scalable full-stack architectures, and fluid mobile applications.</p>
+
+# Hi, I'm Abdulrahman 👋
+
+### Frontend Specialist building toward Full-Stack & Mobile Mastery
+
+I craft pixel-perfect, high-performance interfaces with React, Next.js, and TypeScript — and I'm expanding into backend systems and cross-platform mobile development.
+
+<p>
+  <a href="https://osi-phi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/itseghosime"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
+  <a href="https://x.com/itseghosime"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"></a>
+  <a href="mailto:info.itseghosime@gmail.com"><img src="https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
+</p>
+
 </div>
 
-<br/>
+---
 
 ### 🚀 What I'm Up To
 
-- 💻 **Web Ecosystems:** Crafting high-performance, pixel-perfect UIs with **React, Next.js, and TypeScript**, while diving deep into motion design and fluid micro-interactions.
-- 📱 **Mobile & Full-Stack:** Executing a rigorous roadmap toward full-stack mastery. This includes deploying robust backend architectures, cross-platform mobile apps, and implementing modern web analytics.
-- 🔄 **Philosophy:** Always learning, always iterating, and turning complex structural challenges into seamless digital solutions.
+- **Web Ecosystems** — Building high-performance UIs with React, Next.js, and TypeScript, with a focus on motion design and fluid micro-interactions.
+- **Full-Stack & Mobile** — Following a structured roadmap toward backend architecture, cross-platform mobile apps, and modern web analytics.
+- **Philosophy** — Always learning, always iterating: turning complex structural problems into seamless digital experiences.
 
-<br/>
+---
 
-### 🛠️ Tech Stack & Digital Toolkit
+### 🛠️ Tech Stack
 
-#### ⚔️ Core Competencies (Active Stack)
+**Core (Active Stack)**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-121212?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-121212?style=for-the-badge&logo=typescript&logoColor=%233178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-121212?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-121212?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-121212?style=for-the-badge&logo=tailwind-css&logoColor=%2338B2AC" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/HTML5-121212?style=for-the-badge&logo=html5&logoColor=%23E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-121212?style=for-the-badge&logo=css3&logoColor=%231572B6" alt="CSS3" />
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Figma-000?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma">
+  <img src="https://img.shields.io/badge/WordPress-000?style=for-the-badge&logo=wordpress&logoColor=21759B" alt="WordPress">
+  <img src="https://img.shields.io/badge/HubSpot-000?style=for-the-badge&logo=hubspot&logoColor=FF7A59" alt="HubSpot">
 </p>
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Figma-121212?style=for-the-badge&logo=figma&logoColor=%23F24E1E" alt="Figma" />
-  <img src="https://img.shields.io/badge/WordPress-121212?style=for-the-badge&logo=wordpress&logoColor=%2321759B" alt="WordPress" />
-  <img src="https://img.shields.io/badge/HubSpot-121212?style=for-the-badge&logo=hubspot&logoColor=%23FF7A59" alt="HubSpot" />
+**Currently Upskilling**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL">
+  <img src="https://img.shields.io/badge/Flutter-000?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-000?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart">
+  <img src="https://img.shields.io/badge/React_Native-000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/JWT-000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
+  <img src="https://img.shields.io/badge/CI/CD-000?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="CI/CD">
+  <img src="https://img.shields.io/badge/Jest-000?style=for-the-badge&logo=jest&logoColor=C21325" alt="Jest">
+  <img src="https://img.shields.io/badge/Cypress-000?style=for-the-badge&logo=cypress&logoColor=17202C" alt="Cypress">
 </p>
 
-#### 🚀 Currently Upskilling (Roadmap)
+---
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Dart-121212?style=for-the-badge&logo=dart&logoColor=%230175C2" alt="Dart" />
-  <img src="https://img.shields.io/badge/Flutter-121212?style=for-the-badge&logo=flutter&logoColor=%2302569B" alt="Flutter" />
-  <img src="https://img.shields.io/badge/React_Native-121212?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Node.js-121212?style=for-the-badge&logo=node.js&logoColor=%23339933" alt="Node.js" />
-  <img src="https://img.shields.io/badge/SQL-121212?style=for-the-badge&logo=mysql&logoColor=%234479A1" alt="SQL" />
-</p>
+<div align="center">
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JWT-121212?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-  <img src="https://img.shields.io/badge/Protocols-121212?style=for-the-badge&logo=internetexplorer&logoColor=white" alt="Protocols" />
-  <img src="https://img.shields.io/badge/CI/CD-121212?style=for-the-badge&logo=githubactions&logoColor=%232088FF" alt="CI/CD" />
-  <img src="https://img.shields.io/badge/Jest-121212?style=for-the-badge&logo=jest&logoColor=%23C21325" alt="Jest" />
-  <img src="https://img.shields.io/badge/Cypress-121212?style=for-the-badge&logo=cypress&logoColor=%2317202C" alt="Cypress" />
-</p>
+📫 Reach me at **info.itseghosime@gmail.com** or connect above — always open to interesting projects and collaborations.
 
-<br/>
-
-### 📫 Let's Connect!
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/itseghosime"><img src="https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=%230A66C2" alt="LinkedIn" /></a>
-  <a href="https://osi-phi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://x.com/itseghosime"><img src="https://img.shields.io/badge/X_/_Twitter-121212?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
-  <a href="mailto:info.itseghosime@gmail.com"><img src="https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=%23EA4335" alt="Email" /></a>
-</p>
+</div>
