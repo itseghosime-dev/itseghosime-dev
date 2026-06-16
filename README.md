@@ -1,69 +1,69 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=28&duration=3000&pause=1000&color=38B2AC&center=true&vCenter=true&width=500&lines=Frontend+Architect;Motion+Design+Enthusiast;Full-Stack+in+Progress" alt="Typing SVG" />
-  
-  <h3>Abdulrahman</h3>
-  <p><b>Pixel-Perfect UIs. Scalable Systems. Fluid Motion.</b></p>
+
+# Hi, I'm Abdulrahman 👋
+
+### Frontend Specialist building toward Full-Stack & Mobile Mastery
+
+I craft pixel-perfect, high-performance interfaces with React, Next.js, and TypeScript — and I'm expanding into backend systems and cross-platform mobile development.
+
+<p>
+  <a href="https://osi-phi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/itseghosime"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
+  <a href="https://x.com/itseghosime"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"></a>
+  <a href="mailto:info.itseghosime@gmail.com"><img src="https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
+</p>
+
 </div>
 
 ---
 
-### What I Actually Do
+### 🚀 What I'm Up To
 
-I build interfaces that don't just work — they *feel* right. Currently focused on:
-
-- **Frontend Architecture:** High-performance React/Next.js apps with TypeScript, where every animation has a purpose
-- **Motion & Micro-interactions:** Turning functional UIs into memorable experiences (Framer Motion, GSAP)
-- **Full-Stack Expansion:** Shipping production backends with Node.js, SQL, and JWT auth — not just tutorials
-- **Cross-Platform Mobile:** Flutter & React Native apps that feel native, because they are
-
-> *"Complex structural challenges into seamless digital solutions"* — still true, but now I prove it with shipped code.
+- **Web Ecosystems** — Building high-performance UIs with React, Next.js, and TypeScript, with a focus on motion design and fluid micro-interactions.
+- **Full-Stack & Mobile** — Following a structured roadmap toward backend architecture, cross-platform mobile apps, and modern web analytics.
+- **Philosophy** — Always learning, always iterating: turning complex structural problems into seamless digital experiences.
 
 ---
 
-### Stack (The Real One)
+### 🛠️ Tech Stack
 
-**Daily Drivers**
+**Core (Active Stack)**
+
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-000?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Figma-000?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma">
+  <img src="https://img.shields.io/badge/WordPress-000?style=for-the-badge&logo=wordpress&logoColor=21759B" alt="WordPress">
+  <img src="https://img.shields.io/badge/HubSpot-000?style=for-the-badge&logo=hubspot&logoColor=FF7A59" alt="HubSpot">
 </p>
 
-**Currently Shipping With**
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-</p>
+**Currently Upskilling**
 
-**Testing & Ops**
 <p>
-  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="SQL">
+  <img src="https://img.shields.io/badge/Flutter-000?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-000?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart">
+  <img src="https://img.shields.io/badge/React_Native-000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/JWT-000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
+  <img src="https://img.shields.io/badge/CI/CD-000?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="CI/CD">
+  <img src="https://img.shields.io/badge/Jest-000?style=for-the-badge&logo=jest&logoColor=C21325" alt="Jest">
+  <img src="https://img.shields.io/badge/Cypress-000?style=for-the-badge&logo=cypress&logoColor=17202C" alt="Cypress">
 </p>
 
 ---
 
-### Recent Work
+<div align="center">
 
-| Project | Stack | What It Does |
-|---------|-------|--------------|
-| **[osi-phi.vercel.app](https://osi-phi.vercel.app/)** | Next.js, Tailwind, Framer Motion | Personal portfolio with scroll-driven animations and dark-mode architecture |
-| **WordPress/HubSpot Builds** | PHP, HubSpot CMS, Custom Themes | Enterprise landing pages with conversion-optimized UX |
+📫 Reach me at **info.itseghosime@gmail.com** or connect above — always open to interesting projects and collaborations.
 
-*(Replace with actual project names/descriptions if you have more specific ones)*
-
----
-
-### Let's Build Something
-
-<p>
-  <a href="https://www.linkedin.com/in/itseghosime"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://osi-phi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://x.com/itseghosime"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="mailto:info.itseghosime@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+</div>
