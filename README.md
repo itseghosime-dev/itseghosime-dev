@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Abdulrahman 👋
+# Hi, I'm Itseghosime 👋
 
 ### Frontend Specialist building toward Full-Stack & Mobile Mastery
 
